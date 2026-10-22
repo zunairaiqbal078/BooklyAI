@@ -2,7 +2,7 @@
   "name": "booklyai-be",
   "version": "0.1.0",
   "private": true,
-  "description": "BooklyAI Express API — appointment booking with conversational AI",
+  "description": "BooklyAI Express API \u2014 appointment booking with conversational AI",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",

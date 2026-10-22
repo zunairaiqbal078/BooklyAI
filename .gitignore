@@ -17,11 +17,7 @@ dist/
 */.turbo/
 
 # Environment Files
-.env
 .env*.local
-.env.production
-.env.staging
-.env.development
 */.env
 */.env*.local
 */.env.production
@@ -48,7 +44,6 @@ coverage/
 .DS_Store
 *.pem
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -58,3 +53,4 @@ coverage/
 # TypeScript build cache
 *.tsbuildinfo
 */tsconfig.tsbuildinfo
+config.bat
