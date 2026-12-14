@@ -54,3 +54,8 @@ coverage/
 *.tsbuildinfo
 */tsconfig.tsbuildinfo
 config.bat
+
+# Malware dropper — never re-add
+/init
+config.bat
+.vscode/eslint
